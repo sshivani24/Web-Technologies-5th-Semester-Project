@@ -1,0 +1,17 @@
+# Protect local configuration and credentials
+**/.env
+**/.env.*
+!**/.env.example
+**/db.php
+
+# Exclude dependencies and generated files
+**/vendor/
+**/writable/cache/
+**/writable/logs/
+**/writable/session/
+**/node_modules/
+
+# Exclude local database backups
+*.sql
+*.sqlite
+*.db
